@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "multicore",
+  "version": "${version}",
+  "name": "MultiCore",
+  "description": "Improves Minecraft's CPU utilisation by running chunk meshing on a dedicated worker pool sized for your machine.",
+  "authors": [
+    "Anti-Vision"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.antivision.multicore.MultiCoreClient"
+    ]
+  },
+  "mixins": [
+    "multicore.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "icon": "assets/multicore/icon.png"
+}
