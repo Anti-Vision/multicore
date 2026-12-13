@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/multicore-logo.svg" alt="MultiCore logo" width="180">
+</p>
+
 # MultiCore
 
 <p align="center">
